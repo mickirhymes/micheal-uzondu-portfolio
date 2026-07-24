@@ -537,19 +537,24 @@ export const CaseStudyLayout: React.FC<{ data: CaseStudyData }> = ({ data }) => 
                       setIsPhotoLightboxOpen(true);
                     }
                   }}
-                  className={`w-full text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-6 sm:p-7 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group ${data.photographyGallery && data.photographyGallery.assets.length > 0 ? 'cursor-pointer' : 'cursor-default'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between`}
+                  className={`w-full text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-5 sm:p-6 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group ${data.photographyGallery && data.photographyGallery.assets.length > 0 ? 'cursor-pointer' : 'cursor-default'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between`}
                 >
                   <div>
-                    <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-4">
+                    <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-2">
                       <span>01 // {data.photographyGallery.category}</span>
                       <span className="px-2.5 py-0.5 rounded-full bg-[#1D1D1F] text-white text-[10px] font-mono">
                         {data.photographyGallery.assets.length > 0 ? `${data.photographyGallery.assets.length} Photos` : 'Gallery'}
                       </span>
                     </div>
 
+                    <h4 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-3 flex items-center justify-between">
+                      <span>{data.photographyGallery.title}</span>
+                      <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
+                    </h4>
+
                     {/* Cover image preview or ready placeholder */}
                     {data.photographyGallery.assets.length > 0 && data.photographyGallery.assets[0].image ? (
-                      <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-5 border border-[#E5E5E7]/80 shadow-sm">
+                      <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-3.5 border border-[#E5E5E7]/80 shadow-sm">
                         <img
                           src={data.photographyGallery.assets[0].image}
                           alt="Automotive Photography Cover"
@@ -562,7 +567,7 @@ export const CaseStudyLayout: React.FC<{ data: CaseStudyData }> = ({ data }) => 
                         </div>
                       </div>
                     ) : (
-                      <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#F0F0F2] border border-dashed border-[#D2D2D7] mb-5 flex items-center justify-center">
+                      <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#F0F0F2] border border-dashed border-[#D2D2D7] mb-3.5 flex items-center justify-center">
                         <div className="text-center p-4">
                           <Camera className="w-6 h-6 text-[#86868B] mx-auto mb-2" />
                           <span className="text-xs font-mono text-[#86868B]">Ready for Photography Uploads</span>
@@ -570,10 +575,6 @@ export const CaseStudyLayout: React.FC<{ data: CaseStudyData }> = ({ data }) => 
                       </div>
                     )}
 
-                    <h4 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-2 flex items-center justify-between">
-                      <span>{data.photographyGallery.title}</span>
-                      <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
-                    </h4>
                     <p className="text-xs text-[#515154] leading-relaxed">
                       {data.photographyGallery.description}
                     </p>

@@ -481,16 +481,21 @@ export const PersonalBrandPage: React.FC = () => {
               {/* PROJECT 01: Creator Reel */}
               <button
                 onClick={() => handleOpenModal([creatorReelAsset], 'Creator Reel', 0)}
-                className="text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-6 sm:p-7 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full"
+                className="text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-5 sm:p-6 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-4">
+                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-2">
                     <span>01 // Behind the Scenes • Lifestyle</span>
                     <span className="px-2 py-0.5 rounded-full bg-[#1D1D1F] text-white text-[10px]">Video</span>
                   </div>
 
+                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-3 flex items-center justify-between">
+                    <span>Creator Reel</span>
+                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
+                  </h3>
+
                   {/* Embedded Video Cover Preview */}
-                  <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#121214] mb-5 border border-[#E5E5E7]/80 shadow-sm">
+                  <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#121214] mb-3.5 border border-[#E5E5E7]/80 shadow-sm">
                     <video
                       src={creatorReelVid}
                       preload="metadata"
@@ -505,10 +510,6 @@ export const PersonalBrandPage: React.FC = () => {
                     </div>
                   </div>
 
-                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-2 flex items-center justify-between">
-                    <span>Creator Reel</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
-                  </h3>
                   <p className="text-xs text-[#515154] leading-relaxed">
                     A personal reel showcasing my work behind the camera, creative process, production moments and everyday lifestyle as a multimedia creative.
                   </p>
@@ -518,16 +519,21 @@ export const PersonalBrandPage: React.FC = () => {
               {/* PROJECT 02: Chow Plug Gallery */}
               <button
                 onClick={() => handleOpenModal(chowPlugGallery, 'Chow Plug Gallery', 0)}
-                className="text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-6 sm:p-7 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full"
+                className="text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-5 sm:p-6 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-4">
+                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-2">
                     <span>02 // Food Brand • Catering</span>
                     <span className="px-2 py-0.5 rounded-full bg-[#1D1D1F] text-white text-[10px]">Gallery</span>
                   </div>
 
+                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-3 flex items-center justify-between">
+                    <span>Chow Plug Gallery</span>
+                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
+                  </h3>
+
                   {/* Embedded Gallery Cover Image Preview */}
-                  <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-5 border border-[#E5E5E7]/80 shadow-sm">
+                  <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-3.5 border border-[#E5E5E7]/80 shadow-sm">
                     <img
                       src={chowPlugGallery[0].image}
                       alt="Chow Plug Gallery Cover"
@@ -540,10 +546,6 @@ export const PersonalBrandPage: React.FC = () => {
                     </div>
                   </div>
 
-                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-2 flex items-center justify-between">
-                    <span>Chow Plug Gallery</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
-                  </h3>
                   <p className="text-xs text-[#515154] leading-relaxed">
                     Chow Plug is my entrepreneurial food brand where I previously operated a walk-in food outlet and now provide catering for events and bulk food orders. This gallery showcases a selection of meals and catering work from my journey.
                   </p>
@@ -553,16 +555,21 @@ export const PersonalBrandPage: React.FC = () => {
               {/* PROJECT 03: Creative Team */}
               <button
                 onClick={() => handleOpenModal([creativeTeamAsset], 'Creative Team', 0)}
-                className="text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-6 sm:p-7 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full"
+                className="text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-5 sm:p-6 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-4">
+                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-2">
                     <span>03 // Collaboration • Production</span>
                     <span className="px-2 py-0.5 rounded-full bg-[#1D1D1F] text-white text-[10px]">Photo</span>
                   </div>
 
+                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-3 flex items-center justify-between">
+                    <span>Creative Team</span>
+                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
+                  </h3>
+
                   {/* Embedded Creative Team Image Preview */}
-                  <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-5 border border-[#E5E5E7]/80 shadow-sm">
+                  <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-3.5 border border-[#E5E5E7]/80 shadow-sm">
                     <img
                       src={creativeTeamImg}
                       alt="Creative Team Showcase"
@@ -575,10 +582,6 @@ export const PersonalBrandPage: React.FC = () => {
                     </div>
                   </div>
 
-                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-2 flex items-center justify-between">
-                    <span>Creative Team</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
-                  </h3>
                   <p className="text-xs text-[#515154] leading-relaxed">
                     One of the greatest parts of my creative journey has been collaborating with talented teams to deliver meaningful productions. This photo represents one of those moments.
                   </p>
@@ -592,19 +595,24 @@ export const PersonalBrandPage: React.FC = () => {
                     handleOpenModal(apparelGallery, 'Apparel Design', 0);
                   }
                 }}
-                className={`text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-6 sm:p-7 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group ${apparelGallery.length > 0 ? 'cursor-pointer' : 'cursor-default'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full`}
+                className={`text-left rounded-2xl bg-[#FAFAFC] border border-[#E5E5E7] p-5 sm:p-6 hover:border-[#1D1D1F] hover:shadow-md transition-all duration-300 group ${apparelGallery.length > 0 ? 'cursor-pointer' : 'cursor-default'} focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] flex flex-col justify-between h-full`}
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-4">
+                  <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-2">
                     <span>04 // Fashion • Streetwear • Brand</span>
                     <span className="px-2 py-0.5 rounded-full bg-[#1D1D1F] text-white text-[10px]">
                       {apparelGallery.length > 0 ? 'Gallery' : 'Apparel'}
                     </span>
                   </div>
 
+                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-3 flex items-center justify-between">
+                    <span>Apparel Design</span>
+                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
+                  </h3>
+
                   {/* Embedded Apparel Cover Image Preview or Placeholder */}
                   {apparelGallery.length > 0 ? (
-                    <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-5 border border-[#E5E5E7]/80 shadow-sm">
+                    <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#E5E5E7] mb-3.5 border border-[#E5E5E7]/80 shadow-sm">
                       <img
                         src={apparelGallery[0].image}
                         alt="Apparel Design Cover"
@@ -617,7 +625,7 @@ export const PersonalBrandPage: React.FC = () => {
                       </div>
                     </div>
                   ) : (
-                    <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#F0F0F2] border border-dashed border-[#D2D2D7] mb-5 flex items-center justify-center">
+                    <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-[#F0F0F2] border border-dashed border-[#D2D2D7] mb-3.5 flex items-center justify-center">
                       <div className="text-center p-4">
                         <Sparkles className="w-5 h-5 text-[#86868B] mx-auto mb-1" />
                         <span className="text-xs font-mono text-[#86868B]">Ready for Apparel Uploads</span>
@@ -625,10 +633,6 @@ export const PersonalBrandPage: React.FC = () => {
                     </div>
                   )}
 
-                  <h3 className="text-xl font-medium text-[#1D1D1F] group-hover:text-black mb-2 flex items-center justify-between">
-                    <span>Apparel Design</span>
-                    <ArrowUpRight className="w-4 h-4 text-[#86868B] group-hover:text-[#1D1D1F] transition-colors" />
-                  </h3>
                   <p className="text-xs text-[#515154] leading-relaxed">
                     A collection of visual concepts, merchandise graphics and apparel design experiments created across personal and collaborative brand projects.
                   </p>
@@ -642,21 +646,22 @@ export const PersonalBrandPage: React.FC = () => {
               ].map((item) => (
                 <div
                   key={item.number}
-                  className="rounded-2xl bg-[#FAFAFC]/60 border border-dashed border-[#E5E5E7] p-6 sm:p-7 flex flex-col justify-between h-full opacity-85"
+                  className="rounded-2xl bg-[#FAFAFC]/60 border border-dashed border-[#E5E5E7] p-5 sm:p-6 flex flex-col justify-between h-full opacity-85"
                 >
                   <div>
-                    <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-4">
+                    <div className="flex items-center justify-between text-xs font-mono text-[#86868B] mb-2">
                       <span>{item.number} // {item.category}</span>
                       <Sparkles className="w-3.5 h-3.5 text-[#C7C7CC]" />
                     </div>
 
-                    <div className="w-full aspect-video rounded-xl bg-[#F0F0F2] border border-dashed border-[#D2D2D7] mb-5 flex items-center justify-center">
+                    <h3 className="text-xl font-medium text-[#1D1D1F] mb-3">
+                      Coming Soon
+                    </h3>
+
+                    <div className="w-full aspect-video rounded-xl bg-[#F0F0F2] border border-dashed border-[#D2D2D7] mb-3.5 flex items-center justify-center">
                       <span className="text-xs font-mono text-[#A1A1A6] uppercase tracking-wider">Coming Soon</span>
                     </div>
 
-                    <h3 className="text-xl font-medium text-[#1D1D1F] mb-2">
-                      Coming Soon
-                    </h3>
                     <p className="text-xs text-[#86868B] leading-relaxed">
                       This section will continue to grow with future creative projects, collaborations and experiences.
                     </p>
