@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { Sparkles, Compass, Lightbulb, Wrench, HeartHandshake, Eye, CheckCircle2 } from 'lucide-react';
-import michealPortrait from '../assets/images/about/micheal_portrait.png';
+import portrait from '../assets/images/about/portrait.jpg';
 import { WhatIDoSection } from '../components/WhatIDoSection';
 import { CreativeToolkitSection } from '../components/CreativeToolkitSection';
 import { TestimonialsSection } from '../components/TestimonialsSection';
@@ -45,7 +45,7 @@ export const AboutPage: React.FC = () => {
             >
               <div className="relative rounded-2xl overflow-hidden bg-[#F0F0F2] border border-[#E5E5E7] shadow-lg group">
                 <img
-                  src={michealPortrait}
+                  src={portrait}
                   alt="Micheal Uzondu - Creative Director & Designer"
                   className="w-full h-auto object-cover object-center max-h-[580px] transition-transform duration-700 group-hover:scale-[1.02]"
                 />
