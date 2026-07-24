@@ -47,10 +47,13 @@ export const AboutPage: React.FC = () => {
                 <img
                   src={michealPortrait}
                   alt="Micheal Uzondu - Creative Director & Designer"
+                  loading="eager"
+                  decoding="async"
                   className="w-full h-auto object-cover object-center max-h-[580px] transition-transform duration-700 group-hover:scale-[1.02]"
                   onError={(e) => {
                     const target = e.currentTarget;
-                    if (target.src !== window.location.origin + '/images/about/micheal_portrait.png') {
+                    if (!target.dataset.failed) {
+                      target.dataset.failed = 'true';
                       target.src = '/images/about/micheal_portrait.png';
                     }
                   }}
